@@ -1,6 +1,6 @@
 # Privacy-Preserving Face Recognition with Convolutional Autoencoder & AES
 
-**Author:** Antony Jose ([github.com/antonyjose681](https://github.com/antonyjose681) · [Portfolio](https://antonyjose681.github.io))  
+**Author:** Antony Jose ([github.com/antonyjose681](https://github.com/antonyjose681))  
 **Target Platform:** Python Dual-Framework Pipeline (PyTorch + TensorFlow/Keras + Cryptography)  
 **Presentation Theme:** Cryptographic Midnight Indigo & Violet *(12-Slide Technical Architecture & Evaluation Case Study)*
 
